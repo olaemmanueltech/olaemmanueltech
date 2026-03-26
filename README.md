@@ -1,4 +1,4 @@
-# Hi, I'm Ola Emmanuel 🚀
+# Hi, I'm Emmanuel Adeleke (WEBBER) 🚀
 
 **Senior Software Engineer | 9+ Years Experience | Architect & Automation Expert**
 
@@ -19,4 +19,5 @@ I specialize in building high-performance, cross-platform applications and auton
 
 ---
 
-| [LinkedIn](yourlink.com) | [X/Twitter]( https://x.com/olaemmanul?s=21 )
+https://www.linkedin.com/in/emmanuel-adeleke-3603833b4/
+https://x.com/olaemmanul?s=21
